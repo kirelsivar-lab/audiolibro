@@ -1,0 +1,10 @@
+{
+  "name": "Audiolibros",
+  "short_name": "Audiolibros",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "lang": "es"
+}
